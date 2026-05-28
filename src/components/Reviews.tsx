@@ -6,28 +6,28 @@ import RevealOnScroll from "./RevealOnScroll";
 
 const reviews = [
   {
-    name: "Ama K.",
-    quote: "The sakura pink croissant is everything. It's almost too pretty to eat — almost. Dear Lola is my favourite little spot in Osu, hands down.",
+    name: "Ama A.",
+    quote: "The ceremonial matcha is unlike anything I've had in Accra — or anywhere. The colour alone is enough to stop you. SAYA is something else entirely.",
     stars: 5,
   },
   {
-    name: "Kwesi O.",
-    quote: "The creamy mushroom prawn pasta is absolutely delicious. Rich, perfectly balanced, and the portions are generous. I keep coming back for it!",
+    name: "Kweku B.",
+    quote: "I came for the açaí and stayed for everything else. The luxury cookie is worth the trip alone. This place sets a new standard for what a café in Ghana can be.",
     stars: 5,
   },
   {
-    name: "Efua T.",
-    quote: "Such a beautiful, plant-filled space. The strawberry milkshake was incredible and the staff made me feel so welcome. A real hidden gem in Osu.",
+    name: "Abena S.",
+    quote: "The space is so thoughtfully designed — calm, clean and beautiful. It's become my favourite place to work in the mornings. The hojicha latte is pure comfort.",
     stars: 5,
   },
   {
-    name: "Naa B.",
-    quote: "I come here to work and the smoked salmon focaccia never disappoints. Quiet, cosy, great wifi vibes. Perfect spot for a solo morning out.",
+    name: "Nana K.",
+    quote: "Finally a café that takes ingredients seriously. You can taste the difference in the matcha immediately. The SAYA bowl is everything — I order it every single time.",
     stars: 5,
   },
   {
-    name: "Kojo M.",
-    quote: "The waffles with berries were absolutely worth it. Everything tastes homemade because it is — you can tell the love that goes into every dish.",
+    name: "Efua M.",
+    quote: "The Avocado Garden Bagel and a cold matcha — my weekly ritual. The quality is extraordinary. It feels like a little piece of Tokyo and New York in Accra.",
     stars: 5,
   },
 ];
@@ -38,7 +38,7 @@ function StarRating({ count }: { count: number }) {
       {Array.from({ length: 5 }).map((_, i) => (
         <svg
           key={i}
-          className={`w-4 h-4 ${i < count ? "text-amber-400" : "text-dark/10"}`}
+          className={`w-3.5 h-3.5 ${i < count ? "text-amber-400" : "text-dark/10"}`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >
@@ -59,19 +59,19 @@ function ReviewCard({ review, index }: { review: typeof reviews[0]; index: numbe
       initial={{ opacity: 0, y: 30 }}
       animate={isInView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay: index * 0.1, ease: [0.25, 0.4, 0.25, 1] }}
-      className="bg-cream p-8 border border-coffee-brown/5 hover:border-coffee-brown/15 hover:shadow-lg hover:shadow-coffee-brown/5 transition-all duration-300 group"
+      className="bg-cream p-8 border border-charcoal/5 hover:border-charcoal/12 hover:shadow-lg hover:shadow-charcoal/5 transition-all duration-300"
     >
       <StarRating count={review.stars} />
-      <p className="font-body text-base text-dark/70 leading-relaxed mt-4 mb-6 italic">
+      <p className="font-body text-base text-dark/65 leading-relaxed mt-4 mb-6 italic">
         &ldquo;{review.quote}&rdquo;
       </p>
-      <div className="flex items-center gap-3 pt-4 border-t border-coffee-brown/5">
-        <div className="w-10 h-10 rounded-full bg-coffee-brown/10 flex items-center justify-center">
-          <span className="font-display text-sm font-bold text-coffee-brown">
+      <div className="flex items-center gap-3 pt-4 border-t border-charcoal/5">
+        <div className="w-9 h-9 rounded-full bg-charcoal/8 flex items-center justify-center">
+          <span className="font-display text-sm font-bold text-charcoal">
             {review.name.charAt(0)}
           </span>
         </div>
-        <p className="font-body text-sm font-medium text-coffee-brown">
+        <p className="font-body text-sm font-medium text-charcoal">
           {review.name}
         </p>
       </div>
@@ -81,16 +81,16 @@ function ReviewCard({ review, index }: { review: typeof reviews[0]; index: numbe
 
 export default function Reviews() {
   return (
-    <section className="section-spacing section-padding bg-cream-light">
+    <section className="section-spacing section-padding bg-sand-light">
       <div className="max-w-7xl mx-auto">
         <RevealOnScroll>
           <div className="text-center mb-14">
-            <span className="font-body text-sm tracking-[0.3em] uppercase text-sage mb-4 block">
+            <span className="font-body text-xs tracking-[0.35em] uppercase text-matcha mb-4 block">
               Reviews
             </span>
             <h2 className="heading-lg mb-4">What People Say</h2>
             <p className="body-md max-w-2xl mx-auto">
-              Words from the people who make Dear Lola what it is.
+              From regulars to first-timers — words from the people who make SAYA what it is.
             </p>
           </div>
         </RevealOnScroll>

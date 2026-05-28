@@ -5,24 +5,24 @@ import RevealOnScroll from "./RevealOnScroll";
 
 const features = [
   {
-    title: "Handmade Every Morning",
-    description: "Every croissant, tart and pastry is made from scratch in our kitchen daily — no shortcuts, just honest baking with quality ingredients.",
-    icon: "🥐",
+    title: "Ceremonial-Grade, Always",
+    description: "We never compromise on our matcha. Every cup uses the same ceremonial grade reserved for traditional Japanese tea ceremony — nothing less.",
+    icon: "✦",
   },
   {
-    title: "A Plant-Filled Sanctuary",
-    description: "Settle into our lush, green-filled space adorned with colourful blooms. A quiet corner of Osu where the outside world slows down.",
-    icon: "🌿",
+    title: "A Space to Breathe",
+    description: "SAYA is intentionally designed to be a respite. Clean marble, warm light and quiet that lets you think, work, or simply exist for a while.",
+    icon: "◈",
   },
   {
-    title: "Work-Friendly Nook",
-    description: "A calm, inspiring space perfect for solo work sessions, creative thinking, or simply a good read over a slow coffee.",
-    icon: "✏️",
+    title: "Global Ingredients, Local Heart",
+    description: "From Uji to the Amazon to Accra — we source the world's best because the people of Ghana deserve nothing less than the finest.",
+    icon: "◉",
   },
   {
-    title: "Intimate Garden Seating",
-    description: "With limited indoor and outdoor seating, every visit to Dear Lola feels personal, unhurried and completely yours.",
-    icon: "🪴",
+    title: "Quality Without Shortcuts",
+    description: "Our cookies are hand-portioned, our bagels hand-rolled, our açaí always pure. Every detail is a deliberate choice, made with care.",
+    icon: "◇",
   },
 ];
 
@@ -31,12 +31,13 @@ export default function Community() {
     <section className="section-spacing section-padding bg-cream">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
           {/* Image */}
           <RevealOnScroll delay={0.1}>
             <div className="relative aspect-[4/5] overflow-hidden order-2 lg:order-1">
               <Image
-                src="/images/dl-counter.jpg"
-                alt="Dear Lola Café counter and menu board"
+                src="/images/saya/saya-3.jpg"
+                alt="The SAYA counter from above — marble and precision"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -47,31 +48,30 @@ export default function Community() {
           {/* Content */}
           <RevealOnScroll className="order-1 lg:order-2">
             <div>
-              <span className="font-body text-sm tracking-[0.3em] uppercase text-sage mb-4 block">
-                Why Dear Lola
+              <span className="font-body text-xs tracking-[0.35em] uppercase text-matcha mb-5 block">
+                The SAYA Way
               </span>
               <h2 className="heading-lg mb-6">
                 More Than
                 <br />
-                A Café
+                <span className="italic font-normal">a Café</span>
               </h2>
               <p className="body-lg mb-10">
-                Dear Lola is a feeling — a little oasis in Osu where handmade
-                food, good coffee and a beautiful space come together just for you.
+                SAYA is a standard — a quiet statement that luxury and authenticity belong in Accra, and that every visit should leave you feeling better than when you arrived.
               </p>
 
               <div className="space-y-8">
                 {features.map((f, i) => (
                   <RevealOnScroll key={f.title} delay={0.2 + i * 0.1}>
                     <div className="flex gap-5 items-start group">
-                      <span className="text-2xl mt-0.5 group-hover:scale-110 transition-transform duration-300">
+                      <span className="text-lg mt-0.5 text-charcoal-muted group-hover:text-charcoal transition-colors duration-300 flex-shrink-0 font-body">
                         {f.icon}
                       </span>
                       <div>
-                        <h3 className="font-display text-lg font-semibold text-coffee-brown mb-1">
+                        <h3 className="font-display text-lg font-semibold text-charcoal mb-1.5">
                           {f.title}
                         </h3>
-                        <p className="font-body text-sm text-dark/60 leading-relaxed">
+                        <p className="font-body text-sm text-dark/55 leading-relaxed">
                           {f.description}
                         </p>
                       </div>

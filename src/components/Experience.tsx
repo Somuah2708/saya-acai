@@ -3,62 +3,64 @@
 import Image from "next/image";
 import RevealOnScroll from "./RevealOnScroll";
 
+const pillars = [
+  { label: "Sourced from", value: "Uji, Kyoto" },
+  { label: "Açaí origin", value: "Brazil" },
+  { label: "Our home", value: "Accra, GH" },
+];
+
 export default function Experience() {
   return (
     <section className="section-spacing section-padding bg-cream">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
           {/* Image */}
           <RevealOnScroll>
-            <div className="relative aspect-[4/5] lg:aspect-[3/4] overflow-hidden">
-              <Image
-                src="/images/dl-mirrors.jpg"
-                alt="The circular mirror wall at Dear Lola Café"
-                fill
-                className="object-cover transition-transform duration-700 hover:scale-105"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              {/* Decorative frame */}
-              <div className="absolute inset-4 border border-cream/30 pointer-events-none" />
+            <div className="relative">
+              <div className="relative aspect-[4/5] lg:aspect-[3/4] overflow-hidden">
+                <Image
+                  src="/images/saya/saya-2.png"
+                  alt="SAYA signature Strawberry Matcha drink"
+                  fill
+                  className="object-cover transition-transform duration-700 hover:scale-105"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
+              </div>
+              {/* Accent card */}
+              <div className="absolute -bottom-6 -right-6 bg-charcoal text-cream-light p-6 w-48 hidden md:block">
+                <p className="font-body text-[10px] tracking-[0.2em] uppercase text-cream-light/50 mb-1">Matcha sourced from</p>
+                <p className="font-display text-lg font-bold">Uji, Kyoto</p>
+              </div>
             </div>
           </RevealOnScroll>
 
           {/* Text */}
           <RevealOnScroll delay={0.2}>
             <div className="lg:pl-4">
-              <span className="font-body text-sm tracking-[0.3em] uppercase text-sage mb-4 block">
-                The Experience
+              <span className="font-body text-xs tracking-[0.35em] uppercase text-matcha mb-5 block">
+                The SAYA Experience
               </span>
               <h2 className="heading-lg mb-6">
-                Small Space,
+                Rare Craft.
                 <br />
-                Big Heart
+                <span className="italic font-normal">Intentional Design.</span>
               </h2>
               <p className="body-lg mb-6">
-                At Dear Lola, everything is made from scratch. From the
-                buttery croissants fresh out of the oven each morning to the
-                creamy pastas and handcrafted cold drinks — this is food
-                made with genuine care.
+                Every cup at SAYA begins with the finest ceremonial-grade matcha, stone-ground from shade-grown tencha leaves in Uji, Kyoto — the birthplace of Japanese tea ceremony.
               </p>
-              <p className="body-md mb-8">
-                Nestled on Osu Link, our intimate café is filled with plants,
-                natural light and a warmth that makes every visit feel like
-                coming home. Small by design — special by nature.
+              <p className="body-md mb-10">
+                Paired with authentic Brazilian açaí — pure, unsweetened, sourced straight from the Amazon — we bring Accra a café experience that is truly global in its ingredients and unmistakably at home in Ghana.
               </p>
-              {/* Stats */}
-              <div className="grid grid-cols-3 gap-8 pt-8 border-t border-coffee-brown/10">
-                <div>
-                  <p className="font-display text-3xl md:text-4xl font-bold text-coffee-brown">4.3★</p>
-                  <p className="font-body text-sm text-dark/50 mt-1">Rated</p>
-                </div>
-                <div>
-                  <p className="font-display text-3xl md:text-4xl font-bold text-coffee-brown">100%</p>
-                  <p className="font-body text-sm text-dark/50 mt-1">Handmade</p>
-                </div>
-                <div>
-                  <p className="font-display text-3xl md:text-4xl font-bold text-coffee-brown">7</p>
-                  <p className="font-body text-sm text-dark/50 mt-1">Days Open</p>
-                </div>
+
+              {/* Pillars */}
+              <div className="grid grid-cols-3 gap-6 pt-8 border-t border-charcoal/10">
+                {pillars.map((p) => (
+                  <div key={p.label}>
+                    <p className="font-display text-xl md:text-2xl font-bold text-charcoal">{p.value}</p>
+                    <p className="font-body text-xs text-dark/45 mt-1 tracking-wide">{p.label}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </RevealOnScroll>

@@ -1,29 +1,29 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
+const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700", "800", "900"],
   style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  variable: "--font-display",
   display: "swap",
 });
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-body",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "DEAR LOLA | Artisan Café in Osu, Accra",
+  title: "SAYA | Luxury Specialty Café & Matcha Bar · Accra, Ghana",
   description:
-    "Dear Lola — a beloved artisan café in the heart of Osu, Accra. Handmade croissants, focaccia, pasta, milkshakes and carefully brewed coffee in a lush, intimate setting.",
-  keywords: ["Dear Lola", "café", "Accra", "Ghana", "Osu", "artisan", "croissants", "brunch", "coffee", "pastries", "focaccia"],
+    "SAYA — Accra's premier luxury specialty café and matcha bar. Ceremonial-grade matcha from Uji, Kyoto · Brazilian açaí · NYC-style cookies · Montreal bagels. Find us in Abelemkpe, Accra.",
+  keywords: ["SAYA", "Saya Acai", "café", "Accra", "Ghana", "matcha", "açaí", "Abelemkpe", "luxury café", "specialty coffee", "hojicha"],
   openGraph: {
-    title: "DEAR LOLA",
-    description: "Artisan bakes & handcrafted drinks in the heart of Osu, Accra.",
+    title: "SAYA",
+    description: "Luxury Specialty Café & Matcha Bar · Abelemkpe, Accra, Ghana.",
     type: "website",
   },
 };
@@ -34,7 +34,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${inter.variable}`}>
+    <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
       <body className="antialiased overflow-x-hidden">{children}</body>
     </html>
   );

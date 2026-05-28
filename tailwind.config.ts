@@ -9,26 +9,32 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        coffee: {
-          brown: "#2A9C97",
-          dark: "#1E7570",
-          light: "#38B5B0",
+        charcoal: {
+          DEFAULT: "#1A1614",
+          dark: "#0A0908",
+          light: "#3D3830",
+          muted: "#6B6258",
+        },
+        sand: {
+          DEFAULT: "#EDE5D8",
+          dark: "#D8CEBB",
+          light: "#F5F0E8",
+        },
+        matcha: {
+          DEFAULT: "#5E7B52",
+          dark: "#3E5236",
+          light: "#EAF3E6",
         },
         cream: {
-          DEFAULT: "#FAF8F4",
-          dark: "#EDE8DF",
+          DEFAULT: "#F8F5EF",
+          dark: "#EDE5D8",
           light: "#FEFCFA",
         },
-        sage: {
-          DEFAULT: "#7A9B72",
-          dark: "#5E7A55",
-          light: "#C4864A",
-        },
-        dark: "#1F1F1F",
+        dark: "#1A1614",
       },
       fontFamily: {
-        display: ["var(--font-cormorant)", "serif"],
-        body: ["var(--font-inter)", "sans-serif"],
+        display: ["var(--font-display)", "serif"],
+        body: ["var(--font-body)", "sans-serif"],
       },
       animation: {
         "fade-in": "fadeIn 0.8s ease-out forwards",

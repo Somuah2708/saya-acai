@@ -14,7 +14,7 @@
   }
 
   ::selection {
-    @apply bg-coffee-brown/20 text-coffee-brown;
+    @apply bg-charcoal/15 text-charcoal;
   }
 }
 
@@ -28,19 +28,19 @@
   }
 
   .heading-xl {
-    @apply font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-coffee-brown;
+    @apply font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-charcoal;
   }
 
   .heading-lg {
-    @apply font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-coffee-brown;
+    @apply font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-charcoal;
   }
 
   .heading-md {
-    @apply font-display text-2xl sm:text-3xl font-semibold text-coffee-brown;
+    @apply font-display text-2xl sm:text-3xl font-semibold text-charcoal;
   }
 
   .heading-sm {
-    @apply font-display text-xl sm:text-2xl font-semibold text-coffee-brown;
+    @apply font-display text-xl sm:text-2xl font-semibold text-charcoal;
   }
 
   .body-lg {
@@ -52,30 +52,30 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center px-8 py-3.5 bg-coffee-brown text-cream font-body text-sm font-medium tracking-wider uppercase rounded-none
-    transition-all duration-300 hover:bg-coffee-dark hover:shadow-lg hover:shadow-coffee-brown/20 hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center px-8 py-3.5 bg-charcoal text-cream-light font-body text-sm font-medium tracking-wider uppercase rounded-none
+    transition-all duration-300 hover:bg-charcoal-dark hover:shadow-lg hover:shadow-charcoal/20 hover:-translate-y-0.5;
   }
 
   .btn-outline {
-    @apply inline-flex items-center justify-center px-8 py-3.5 border-2 border-coffee-brown text-coffee-brown font-body text-sm font-medium tracking-wider uppercase rounded-none
-    transition-all duration-300 hover:bg-coffee-brown hover:text-cream hover:shadow-lg hover:shadow-coffee-brown/20 hover:-translate-y-0.5;
+    @apply inline-flex items-center justify-center px-8 py-3.5 border-2 border-charcoal text-charcoal font-body text-sm font-medium tracking-wider uppercase rounded-none
+    transition-all duration-300 hover:bg-charcoal hover:text-cream-light hover:shadow-lg hover:shadow-charcoal/20 hover:-translate-y-0.5;
   }
 }
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #FAF8F4;
+  background: #F8F5EF;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2A9C97;
-  border-radius: 4px;
+  background: #1A1614;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #1E7570;
+  background: #0A0908;
 }
